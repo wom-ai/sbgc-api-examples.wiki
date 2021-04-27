@@ -14,5 +14,9 @@ javaw -> java
 ```
 $ sh ./run.sh
 ```
+
+## HOWTO CAME-TV Gimbal
+* https://cametvblog.com/now-that-you-own-a-came-tv-gimbal-the-basics/
+
 ## How to restore CAME-TV-Single Gimbal
 * https://cametvblog.com/how-to-restore-came-tv-came-single-gimbal-stabilizer-to-default-profile/
