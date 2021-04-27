@@ -20,6 +20,7 @@ $ sh ./run.sh
 * https://cametvblog.com/how-do-i-download-install-and-launch-simplebgc-software-on-mac-osx/
 * https://cametvblog.com/came-tv-authorized-versions-of-the-simplebgc-software/
 * https://cametvblog.com/how-do-i-know-what-version-software-to-use-with-my-gimbal/
+* https://cametvblog.com/how-to-properly-replace-your-came-single-battery/
 
-## How to restore CAME-TV-Single Gimbal
+### How to restore CAME-TV-Single Gimbal
 * https://cametvblog.com/how-to-restore-came-tv-came-single-gimbal-stabilizer-to-default-profile/
