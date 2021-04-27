@@ -1,4 +1,5 @@
-Welcome to the sbgc-api-examples wiki!
+# Remote Control from Ubuntu Linux
+
 ## References
 * https://www.basecamelectronics.com/serialapi/
 
