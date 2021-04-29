@@ -2,6 +2,12 @@
 
 ## References
 * https://www.basecamelectronics.com/serialapi/
+## CAME-TV-Single Manual
+* Turn on CAME-TV-Single (Reset IMU as 0 degree for current state.)
+* Connect Micro USB(It's UART, Not USB).
+* Run ```./LinuxSerialControl```
+```
+```
 
 ## SimpleBGC GUI for Calibration and Debuging
 * Download SimpleBGC_GUI_2_56b7.zip Only for CAME-TV-Single (https://www.basecamelectronics.com/downloads/32bit/)
