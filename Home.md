@@ -60,8 +60,15 @@ writeByte(67) on FD(3)
 
 ## SimpleBGC GUI for Calibration and Debuging
 * Download SimpleBGC_GUI_2_56b7.zip Only for CAME-TV-Single (https://www.basecamelectronics.com/downloads/32bit/)
-* Install Oracle JAVA
-* Modify run.sh
+* **Install Oracle JAVA, Not OpenJDK** 
+  * Reference: https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-18-04
+```
+$ java -version
+java version "1.8.0_291"
+Java(TM) SE Runtime Environment (build 1.8.0_291-b10)
+Java HotSpot(TM) 64-Bit Server VM (build 25.291-b10, mixed mode)
+```
+* Modify `run.sh`
 ```
 javaw -> java
 ```
