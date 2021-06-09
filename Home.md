@@ -7,6 +7,15 @@
   * Get rid of Micro USB Cable from Gimbal
   * Turn on CAME-TV-Single (Reset IMU as 0 degree for current state.)
 * Connect Micro USB(It's UART, Not USB).
+
+* Check out https://github.com/wom-ai/sbgc-api-examples/blob/master/LinuxSerialControl/
+* Compile using Cmake
+```
+$ mkdir build
+$ cd build 
+$ cmake .. // configuration on parent directory
+$ make     // actual compilation
+```
 * Run ```./LinuxSerialControl```
 ```
 $ make && ./LinuxSerialControl 
