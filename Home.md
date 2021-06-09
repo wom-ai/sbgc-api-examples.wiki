@@ -3,9 +3,9 @@
 ## References
 * https://www.basecamelectronics.com/serialapi/
 ## CAME-TV-Single Manual
-* Reset IMU Angle
+* "FULL" Reset IMU Angle
   * Get rid of Micro USB Cable from Gimbal
-  * Turn on CAME-TV-Single (Reset IMU as 0 degree for current state.)
+  * Turn off and on CAME-TV-Single (Reset IMU as 0 degree for current state.)
 * Connect Micro USB(It's UART, Not USB).
 
 * Check out https://github.com/wom-ai/sbgc-api-examples/blob/master/LinuxSerialControl/
