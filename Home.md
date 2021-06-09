@@ -66,6 +66,11 @@ writeByte(62) on FD(3)
 writeByte(67) on FD(3)
 ...
 ```
+## Hardware Abstraction Layer
+* Message Construction Module: https://github.com/wom-ai/sbgc-api-examples/tree/master/libraries
+  * There is original one for Arduino.
+  * @streoboy wrote another one for Linux
+    * https://github.com/wom-ai/sbgc-api-examples/blob/master/libraries/SBGC_Linux/SBGC_Linux.cpp
 
 ## SimpleBGC GUI for Calibration and Debuging
 * Download SimpleBGC_GUI_2_56b7.zip Only for CAME-TV-Single (https://www.basecamelectronics.com/downloads/32bit/)
